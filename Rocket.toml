@@ -1,0 +1,12 @@
+[global]
+profile = "debug"
+address = "127.0.0.1"
+port = 8080
+workers = 1
+secret_key = "secretkey123"
+
+[debug]
+# Configurações específicas para o perfil de debug
+
+[release]
+# Configurações específicas para o perfil de release
